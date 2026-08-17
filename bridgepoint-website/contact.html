@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | BridgePoint Business Solutions</title>
+<meta name="description" content="Get in touch with BridgePoint Business Solutions to schedule a free consultation.">
+<meta property="og:title" content="Contact | BridgePoint Business Solutions">
+<meta property="og:description" content="Get in touch with BridgePoint Business Solutions to schedule a free consultation.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <div class="brand-mark">BP</div>
+      <div class="brand-word">
+        <div class="l1">BridgePoint</div>
+        <div class="l2">Business Solutions</div>
+      </div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div style="display:flex; align-items:center; gap:14px;">
+      <a href="contact.html" class="btn btn-gold" id="nav-cta-desktop">Schedule a Consultation</a>
+      <button class="hamburger" id="hamburger-btn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="about.html">About</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="contact.html" class="btn btn-gold">Schedule a Consultation</a>
+  </div>
+</header>
+<section class="page-header">
+  <div class="hero-grid"></div>
+  <div class="container">
+    <p class="crumb"><a href="index.html">Home</a> / Contact</p>
+    <h1>Let's Talk About Your Business</h1>
+    <p>Tell us a bit about your business and what you need help with. We typically respond within one business day.</p>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container contact-grid">
+    <div class="contact-info reveal">
+      <p class="eyebrow on-light">Contact</p>
+      <h2 style="font-size:clamp(24px,3vw,32px); font-weight:800; margin-top:14px;">Get In Touch</h2>
+      <p style="color:var(--text-gray); font-size:15px; line-height:1.7; margin-top:16px;">Fill out the form and a member of the BridgePoint team will follow up.</p>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="1"/></svg>
+        <div><p><a href="mailto:hello@bridgepointbusiness.com" style="color:inherit;">hello@bridgepointbusiness.com</a></p><span>Email us anytime</span></div>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div><p>+1 XXX XXX XXXX</p><span>Phone number coming soon</span></div>
+      </div>
+    </div>
+
+    <form id="contact-form" class="reveal reveal-d2" novalidate>
+      <div class="field">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="fname" required>
+        <span class="err"></span>
+      </div>
+      <div class="field">
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="lname" required>
+        <span class="err"></span>
+      </div>
+      <div class="field full">
+        <label for="email">Business Email</label>
+        <input type="email" id="email" name="email" required>
+        <span class="err"></span>
+      </div>
+      <div class="field">
+        <label for="company">Company</label>
+        <input type="text" id="company" name="company" required>
+        <span class="err"></span>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone">
+        <span class="err"></span>
+      </div>
+      <div class="field full">
+        <label for="help">What Can We Help With?</label>
+        <select id="help" name="help" required>
+          <option value="">Select an option</option>
+          <option>Finance &amp; Accounting Support</option>
+          <option>Collections</option>
+          <option>Virtual Business Support</option>
+          <option>Digital Support</option>
+          <option>Dedicated Team / Custom</option>
+        </select>
+        <span class="err"></span>
+      </div>
+      <div class="field full">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+        <span class="err"></span>
+      </div>
+      <div class="field full">
+        <button type="submit" class="btn btn-navy btn-block">Request a Consultation</button>
+      </div>
+    </form>
+
+    <div id="form-success">
+      <h4>Thank you &mdash; your request has been received.</h4>
+      <p>A member of the BridgePoint team will follow up within one business day.</p>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-mark">BP</div>
+          <div class="brand-word">
+            <div class="l1">BridgePoint</div>
+            <div class="l2">Business Solutions</div>
+          </div>
+        </div>
+        <p class="footer-tagline">Finance. Collections. Business Support.</p>
+      </div>
+      <div class="ffooter-nav">
+        <h5>Navigation</h5>
+        <div class="flinks">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="about.html">About</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="fcontact">
+        <h5>Contact</h5>
+        <p><a href="mailto:hello@bridgepointbusiness.com" style="color:inherit;">hello@bridgepointbusiness.com</a></p>
+        <p>+1 XXX XXX XXXX</p>
+        <p class="note">Supporting U.S. businesses with professional remote operations.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 BridgePoint Business Solutions. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
